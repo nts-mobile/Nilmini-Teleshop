@@ -1,0 +1,18 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><script>
+const params = new URLSearchParams(window.location.search);
+
+let payment = {
+  order_id: params.get("order_id") || "NTS001",
+  amount: params.get("amount") || "0",
+  method: "PayHere",
+  date: new Date().toLocaleString(),
+  status: "PAID"
+};
+
+let payments = JSON.parse(localStorage.getItem("payments")) || [];
+payments.push(payment);
+localStorage.setItem("payments", JSON.stringify(payments));
+
+document.getElementById("oid").innerText = payment.order_id;
+document.getElementById("amount").innerText = payment.amount;
+</script>

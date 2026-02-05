@@ -1,0 +1,34 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - NTS Mobile</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h2>🔐 Admin Login</h2>
+
+<div id="login">
+  <input type="password" id="password" placeholder="Enter Admin Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="panel" style="display:none;">
+  <h2>📱 Add New Phone</h2>
+
+  <input type="text" id="name" placeholder="Phone Name">
+  <input type="text" id="price" placeholder="Price">
+  <input type="text" id="discount" placeholder="Discount %">
+  <input type="text" id="image" placeholder="Image URL">
+
+  <button onclick="addPhone()">Add Phone</button>
+
+  <h3>📦 Phone List</h3>
+  <ul id="adminList"></ul>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

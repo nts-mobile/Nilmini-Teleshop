@@ -1,0 +1,14 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>let phones = JSON.parse(localStorage.getItem("phones")) || [];
+
+let container = document.getElementById("phones");
+
+phones.forEach(p=>{
+  container.innerHTML += `
+  <div class="phone-box">
+    <span class="discount">-${p.discount}%</span>
+    <img src="${p.image}">
+    <h3>${p.name}</h3>
+    <p class="price">Rs. ${p.price}</p>
+    <button>Add to Cart</button>
+  </div>`;
+});
